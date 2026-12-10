@@ -1,0 +1,6 @@
+{
+  "name": "SBM FASHION",
+  "description": "SBM FASHION — Luxury Pakistani women's couture, bridal wear, luxury pret, formal ensembles, and embroidered lawn collections. Your Style, Your Elegance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
